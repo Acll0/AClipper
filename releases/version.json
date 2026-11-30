@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.0.8",
+      "name": "Обновление кода AClipper v1.0.7.5",
       "clean_dirs": [
         "_internal/_vlt"
       ],
