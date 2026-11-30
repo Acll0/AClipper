@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.7.5",
   "notes": "Обновление AClipper v1.0.8: исправлен вылет FFmpeg (2880417800), улучшена чёткость веб-камеры, ускорена загрузка YouTube через прокси, обновлён yt-dlp и исправлено автообновление для путей со скобками.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
