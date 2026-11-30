@@ -13,10 +13,10 @@
       "clean_dirs": [
         "_internal/_vlt"
       ],
-      "filename": "patch.108.zip",
-      "sha256": "bfbefac735bd52adb1e6c76e3419bc1d2819c07d6cd94d5032a274f1d40cc14a",
+      "filename": "AClipper_Update_v1.0.7.5.zip",
+      "sha256": "1917da35a610141e7dcbfbd7f5af8827607e35de63eef6b1847e3766aff01e2e",
       "size_bytes": 13598324,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.8/patch.108.zip"
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.7.5/AClipper_Update_v1.0.7.5.zip"
     },
     {
       "id": "ffmpeg_compat",
