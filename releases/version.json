@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7.5",
-  "notes": "",
+  "version": "1.0.9",
+  "notes": "UPDATE v1.0.9: 1) Выбор и диагностика режима ускорения Whisper (auto / int8 / int8_float16 / float16) с проверкой совместимости CUDA и подсказкой при низкой скорости. 2) YouTube Bridge: увеличен таймаут чанков (25 с) и снижена нагрузка на прокси; обновлён yt-dlp и Deno runtime. 3) Надёжное автообновление для путей с пробелами/скобками (LiteralPath + update_plan.json), откат при пустых временных файлах рендера и защита от зависания завершения подпроцессов FFmpeg. 4) Накопительный защищённый патч от базовой версии 1.0.2 (PyArmor + _vlt).",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,14 +9,19 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.0.7.5",
+      "name": "Обновление кода AClipper v1.0.9",
       "clean_dirs": [
         "_internal/_vlt"
       ],
-      "filename": "AClipper_Update_v1.0.7.5.zip",
-      "sha256": "1917da35a610141e7dcbfbd7f5af8827607e35de63eef6b1847e3766aff01e2e",
-      "size_bytes": 13598324,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.7.5/AClipper_Update_v1.0.7.5.zip"
+      "delete_files": [
+        "core",
+        "_internal/core",
+        "downloader.py"
+      ],
+      "filename": "AClipper_Update_v1.0.9.zip",
+      "sha256": "b1603d3388578d1ad05aa90f843e8b4ce4a8b52922aefd4a8398693713f78f37",
+      "size_bytes": 12774051,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9/AClipper_Update_v1.0.9.zip"
     },
     {
       "id": "ffmpeg_compat",
@@ -39,6 +44,22 @@
       "sha256": "83f03b98d6095d8ed374ae53f82f427ce64c6ffd7012e53bdd03ece509839a91",
       "size_bytes": 41819916,
       "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.7.4/AClipper_Deno_Runtime.zip"
+    },
+    {
+      "id": "ytdlp_bin",
+      "name": "Актуальный движок yt-dlp (поддержка нового плеера YouTube)",
+      "check_path": "yt-dlp.exe",
+      "min_size_bytes": 10644071,
+      "check_sha256": "e95f97012a65f307deca61ebc4eec116b60fce0ca7694466ca7312e1c8cd969b",
+      "filename": "AClipper_YtDlp_Runtime.zip",
+      "sha256": "52f17b792021ecb0ebf5934a16d0d90f2fe61e4b0cabb554ea9dcbc92ab28838",
+      "size_bytes": 10457307,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9/AClipper_YtDlp_Runtime.zip"
     }
+  ],
+  "delete_files": [
+    "core",
+    "_internal/core",
+    "downloader.py"
   ]
 }
