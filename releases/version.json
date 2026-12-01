@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "notes": "UPDATE v1.0.9: 1) Выбор и диагностика режима ускорения Whisper (auto / int8 / int8_float16 / float16) с проверкой совместимости CUDA и подсказкой при низкой скорости. 2) YouTube Bridge: увеличен таймаут чанков (25 с) и снижена нагрузка на прокси; обновлён yt-dlp и Deno runtime. 3) Надёжное автообновление для путей с пробелами/скобками (LiteralPath + update_plan.json), откат при пустых временных файлах рендера и защита от зависания завершения подпроцессов FFmpeg. 4) Накопительный защищённый патч от базовой версии 1.0.2 (PyArmor + _vlt).",
+  "version": "1.0.9.1",
+  "notes": "UPDATE v1.0.9.1: 1) Хотфикс yt-dlp.exe: заменён на автономный onefile-движок (исправляет ошибку Failed to load Python DLL _internal\\python314.dll). 2) YouTube Bridge: исправлен ложный сброс готового клипа при перемотке/завершении нарезки, таймаут чанков 25 с и автоподгрузка Deno. 3) Выбор режима ускорения Whisper (auto / int8 / int8_float16 / float16), фикс светлой темы GUI и стабильности FFmpeg. 4) Накопительный защищённый патч от базовой версии 1.0.2 (PyArmor + _vlt).",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.0.9",
+      "name": "Обновление кода AClipper v1.0.9.1",
       "clean_dirs": [
         "_internal/_vlt"
       ],
@@ -18,10 +18,10 @@
         "_internal/core",
         "downloader.py"
       ],
-      "filename": "AClipper_Update_v1.0.9.zip",
-      "sha256": "b1603d3388578d1ad05aa90f843e8b4ce4a8b52922aefd4a8398693713f78f37",
-      "size_bytes": 12774051,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9/AClipper_Update_v1.0.9.zip"
+      "filename": "AClipper_Update_v1.0.9.1.zip",
+      "sha256": "23f2200c3583e0dfb7ceb0e44008edd0d1d7968df924172777db45742ddc702e",
+      "size_bytes": 12774327,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.1/AClipper_Update_v1.0.9.1.zip"
     },
     {
       "id": "ffmpeg_compat",
@@ -49,12 +49,12 @@
       "id": "ytdlp_bin",
       "name": "Актуальный движок yt-dlp (поддержка нового плеера YouTube)",
       "check_path": "yt-dlp.exe",
-      "min_size_bytes": 10644071,
-      "check_sha256": "e95f97012a65f307deca61ebc4eec116b60fce0ca7694466ca7312e1c8cd969b",
+      "min_size_bytes": 23627865,
+      "check_sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
       "filename": "AClipper_YtDlp_Runtime.zip",
-      "sha256": "52f17b792021ecb0ebf5934a16d0d90f2fe61e4b0cabb554ea9dcbc92ab28838",
-      "size_bytes": 10457307,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9/AClipper_YtDlp_Runtime.zip"
+      "sha256": "acbd46e71c7abd965c85eceab34ebaadc699bbfe6f3105fc9e0128037840cc2a",
+      "size_bytes": 23389918,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.1/AClipper_YtDlp_Runtime.zip"
     }
   ],
   "delete_files": [
