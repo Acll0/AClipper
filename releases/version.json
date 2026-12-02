@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9.2",
-  "notes": "UPDATE v1.0.9.2: 1) Хотфикс вылетов на ~70% для видеокарт GTX 10xx (Pascal, в т.ч. GTX 1070): безопасный CUDA batch/очистка памяти между чанками и отказ от нестабильного DirectML после CUDA в аудио-разметке (без влияния на RTX, GTX 16xx, AMD, Intel и CPU). 2) Откат ONNX GPU→CPU на любом окне анализа и диагностика нативных сбоев в crash_trace.log / app.log. 3) Включает исправления v1.0.9.1 (автономный onefile yt-dlp.exe, стабильность YouTube Bridge, выбор compute_type Whisper). 4) Накопительный защищённый патч от базовой версии 1.0.2 (PyArmor + _vlt).",
+  "version": "1.0.9.3",
+  "notes": "UPDATE v1.0.9.3: 1) Исправлен рассинхрон звука и видео после рендера/перерендера (единая шкала V+A, CFR до фильтров и парная склейка, точный trim без входного -ss). 2) Кнопки удаления папок по Дате и Стрим ID (clips и shorts). 3) Галочка автоудаления исходников после рендера (по умолчанию выключена). 4) Включает все исправления v1.0.9.2.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.0.9.2",
+      "name": "Обновление кода AClipper v1.0.9.3",
       "clean_dirs": [
         "_internal/_vlt"
       ],
@@ -18,10 +18,10 @@
         "_internal/core",
         "downloader.py"
       ],
-      "filename": "AClipper_Update_v1.0.9.2.zip",
-      "sha256": "e11f21f55582d56f676f32e2b739cbf0703b5d7f014bd2e8688ef8714a1ff8f5",
-      "size_bytes": 12779210,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.2/AClipper_Update_v1.0.9.2.zip"
+      "filename": "AClipper_Update_v1.0.9.3.zip",
+      "sha256": "aafd7e5295521a577083eccb1ca3a63c6ebd8634f95b8f276f4e09554935b179",
+      "size_bytes": 12786463,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.3/AClipper_Update_v1.0.9.3.zip"
     },
     {
       "id": "ffmpeg_compat",
