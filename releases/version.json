@@ -1,27 +1,28 @@
 {
-  "version": "1.0.9.4",
-  "notes": "UPDATE v1.0.9.4: 1) Загрузка своей рекламной/финальной заставки в конец ролика (видео со звуком/без или картинка). 2) Выбор заполнения экрана при «Только вебка»: залипалка во 2-й части кадра, размытие сверху/снизу или чёрные полосы. 3) Удаление папок по Дате и Стрим ID кнопкой-корзинкой прямо в выпадающих списках (clips и shorts). 4) Все исправления рассинхрона звука/видео и автоудаление исходников из v1.0.9.3.",
+  "version": "1.1.0",
+  "notes": "v1.1.0 PRO UPDATE: AClipper стал ещё стильнее и функциональнее!\n• AClipper PRO (подключение на https://aclipper.pro): Telegram бот, Уникализатор, форматы Топ 5 / Сериал / нарезка на равные части / 16:9, рендер до 8K 60/120 FPS (Juicy FX, Punch Zoom, Blur, Auto Hook), комментарии чата, свои шрифты/SFX и автопоиск по API ИИ.\n• Улучшена стабильность рендера, автонарезки и обновления.\n• Включены все предыдущие обновления начиная с v1.0.2.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
-    "_internal/_vlt"
+    "_internal/core"
   ],
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.0.9.4",
+      "name": "Обновление кода AClipper v1.1.0",
       "clean_dirs": [
-        "_internal/_vlt"
+        "_internal/core"
       ],
       "delete_files": [
         "core",
-        "_internal/core",
-        "downloader.py"
+        "downloader.py",
+        "_internal/_vlt",
+        "_internal/pyarmor_runtime_000000"
       ],
-      "filename": "AClipper_Update_v1.0.9.4.zip",
-      "sha256": "6434824278766ac0cb507021de29843ae286fa5518d87dd13ad8b46427002fcf",
-      "size_bytes": 12796084,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.4/AClipper_Update_v1.0.9.4.zip"
+      "filename": "AClipper_Update_v1.1.0.zip",
+      "sha256": "1f7ed95a7f4c41ae227ea5227d3d5f178e21fed0c382b1533b351a87adbbc317",
+      "size_bytes": 26401394,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.1.0/AClipper_Update_v1.1.0.zip"
     },
     {
       "id": "ffmpeg_compat",
@@ -59,7 +60,8 @@
   ],
   "delete_files": [
     "core",
-    "_internal/core",
-    "downloader.py"
+    "downloader.py",
+    "_internal/_vlt",
+    "_internal/pyarmor_runtime_000000"
   ]
 }
