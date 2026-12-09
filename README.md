@@ -10,7 +10,7 @@
 </p>
 
 <h3 align="center">
-  📥 <a href="https://drive.google.com/file/d/19GW9pxFEvAYZE_shN4vMmvtwKtdxCs9c/view?usp=sharing">Скачать AClipper v1.0.2 для Windows (Google Диск)</a>
+  📥 <a href="https://drive.google.com/file/d/19GW9pxFEvAYZE_shN4vMmvtwKtdxCs9c/view?usp=sharing">Скачать AClipper для Windows </a>
 </h3>
 
 ---
@@ -73,7 +73,7 @@
 
 ## 🚀 Установка
 
-1. Скачайте установщик: 📥 [**AClipper_Setup.exe (Google Диск)**](https://drive.google.com/file/d/19GW9pxFEvAYZE_shN4vMmvtwKtdxCs9c/view?usp=sharing) (или во вкладке [**Releases**](https://github.com/Acll0/AClipper/releases)).
+1. Скачайте установщик: 📥 [**AClipper_Setup.exe (Google Диск)**]https://aclipper.pro)).
 2. Запустите файл и следуйте инструкциям мастера установки.
 3. Программа автоматически установится и создаст ярлык на рабочем столе.
 
