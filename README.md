@@ -10,7 +10,7 @@
 </p>
 
 <h3 align="center">
-  📥 <a href="https://drive.google.com/file/d/19GW9pxFEvAYZE_shN4vMmvtwKtdxCs9c/view?usp=sharing">Скачать AClipper для Windows </a>
+  📥 <a href="https://aclipper.pro">Скачать AClipper для Windows </a>
 </h3>
 
 ---
@@ -68,14 +68,6 @@
 - **Оперативная память**: от 4 ГБ (рекомендуется 8 ГБ)
 - **Видеокарта**: любая — NVIDIA, AMD Radeon, Intel или встроенная (ускорение подбирается автоматически)
 - **Место на диске**: ~3 ГБ
-
----
-
-## 🚀 Установка
-
-1. Скачайте установщик: 📥 [**AClipper_Setup.exe (Google Диск)**]https://aclipper.pro)).
-2. Запустите файл и следуйте инструкциям мастера установки.
-3. Программа автоматически установится и создаст ярлык на рабочем столе.
 
 ---
 
