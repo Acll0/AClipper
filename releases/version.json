@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "v1.1.0 PRO UPDATE: AClipper стал ещё стильнее и функциональнее!\n• AClipper PRO (подключение на https://aclipper.pro): Telegram бот, Уникализатор, форматы Топ 5 / Сериал / нарезка на равные части / 16:9, рендер до 8K 60/120 FPS (Juicy FX, Punch Zoom, Blur, Auto Hook), комментарии чата, свои шрифты/SFX и автопоиск по API ИИ.\n• Улучшена стабильность рендера, автонарезки и обновления.\n• Включены все предыдущие обновления начиная с v1.0.2.",
+  "version": "1.1.1",
+  "notes": "v1.1.1: исправления и улучшения\n• ГУИ корректно адаптируется под экран и масштаб, убраны обрезанные кнопки.\n• Субтитры рендерятся на разных дисках и со спецсимволами в пути.\n• Маты корректно запикиваются.\n• Исправлены заголовки и описания Shorts (не тянутся из старых стримов).\n• Убраны лишние чёрные полосы, обновлён прогресс-бар и добавлен разделитель вебка/игра на холсте.\n• Поправлено автообновление для папок со скобками и пробелами.\n• Включены все предыдущие обновления начиная с v1.0.2.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.1.0",
+      "name": "Обновление кода AClipper v1.1.1",
       "clean_dirs": [
         "_internal/core"
       ],
@@ -19,10 +19,10 @@
         "_internal/_vlt",
         "_internal/pyarmor_runtime_000000"
       ],
-      "filename": "AClipper_Update_v1.1.0.zip",
-      "sha256": "1f7ed95a7f4c41ae227ea5227d3d5f178e21fed0c382b1533b351a87adbbc317",
-      "size_bytes": 26401394,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.1.0/AClipper_Update_v1.1.0.zip"
+      "filename": "AClipper_Update_v1.1.1.zip",
+      "sha256": "570edb4b006863eaf5862916f510dc79558eaaa9a535dfff60fdf7abba7b079a",
+      "size_bytes": 26552626,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.1.1/AClipper_Update_v1.1.1.zip"
     },
     {
       "id": "ffmpeg_compat",
