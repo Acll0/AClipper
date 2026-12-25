@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "notes": "v1.1.4: удобный интерфейс без скрытых кнопок, новая 1-я вкладка, ТОП-режим и быстрый правщик в предпросмотре\n• Все функции сразу открыты: убран урезанный «Простой режим», вкладка монтажа удобно разделена по категориям и запоминает выбранный раздел после перезапуска.\n• Переработана 1-я вкладка слева направо: поиск моментов сверху, редактор клипов слева, скачивание с потоками и лимитом клипов справа + кнопка перехода к монтажу; в окне ИИ-поиска кнопки выстроены по порядку действий.\n• Кнопка «🚀 РЕНДЕР» на 2-й вкладке стала заметнее, подсвечивается и сразу показывает число клипов в папке; убрана лишняя кнопка YouTube, улучшены подсказки общих настроек.\n• Предпросмотр (3-я вкладка): добавлены переключатели заголовка, субтитров и включённых эффектов (SFX, блюр, цензура и др.) прямо перед перерендером.\n• Улучшен режим «ТОП»: настройка вебки и формата кадра (16:9 с размытием, с полосами, с вебкой или без) отдельно для каждого клипа с кнопкой «Ко всем», зум при выделении вебки и прогресс-кружочки без шапки.\n• Широкий и плавный таймлайн подрезки с удобными ползунками, исправлено слово «субтитры» по всей программе.\n• PRO: добавлена опция «Своя длина роликов» (от/до секунд).",
+  "version": "1.2.0",
+  "notes": "v1.2.0: ускоренная обработка русских стримов, автоматическое определение 99 языков с установкой дополнительных языков прямо в программе, новый тариф PRO MAX (нарезка во время стрима, ведение аккаунтов на автопилоте + автопостинг, встроенный ИИ, автовебка ИИ, свои залипалки и стили субтитров), универсальный режим нарезки и улучшения стабильности.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.1.4",
+      "name": "Обновление кода AClipper v1.2.0",
       "clean_dirs": [
         "_internal/core"
       ],
@@ -19,10 +19,10 @@
         "_internal/_vlt",
         "_internal/pyarmor_runtime_000000"
       ],
-      "filename": "AClipper_Update_v1.1.4.zip",
-      "sha256": "b42440fb2ec1b7df3f917072f7f1be7ac8cea8bfd40ec70a9d1ba12c92098125",
-      "size_bytes": 27973791,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.1.4/AClipper_Update_v1.1.4.zip"
+      "filename": "AClipper_Update_v1.2.0.zip",
+      "sha256": "604c82b5359d728a7036bb3282fe5d311fcc0d2b9693345be9e5cc66c67d65cf",
+      "size_bytes": 192646584,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.0/AClipper_Update_v1.2.0.zip"
     },
     {
       "id": "ffmpeg_compat",
@@ -33,7 +33,7 @@
       "filename": "AClipper_FFmpeg_v7.1.zip",
       "sha256": "183cbdc6275e4f66ce8019de3a79cd7a3cdce28c2fdbf13dfc61223d953bcda5",
       "size_bytes": 62382694,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.7.4/AClipper_FFmpeg_v7.1.zip"
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.7/AClipper_FFmpeg_v7.1.zip"
     },
     {
       "id": "ytdlp_deno",
@@ -56,6 +56,17 @@
       "sha256": "acbd46e71c7abd965c85eceab34ebaadc699bbfe6f3105fc9e0128037840cc2a",
       "size_bytes": 23389918,
       "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.1/AClipper_YtDlp_Runtime.zip"
+    },
+    {
+      "id": "gigaam_v4_ru",
+      "name": "Русский язык (обязательный языковой пакет)",
+      "check_path": "models/gigaam_v4/v4_rnnt_encoder.int8.onnx",
+      "min_size_bytes": 249687548,
+      "check_sha256": "b345ead5a2f072d9a1d7f0ced832048add976e6f7c135a27688d6db60221c0d8",
+      "filename": "AClipper_GigaAM_v4_RU.zip",
+      "sha256": "e0c7f3ea1cde21f6325651cdeb5acd62d1080f81f2e214febc799fd079341867",
+      "size_bytes": 733516435,
+      "url": "https://github.com/Acll0/AClipper/releases/download/models-v1/AClipper_GigaAM_v4_RU.zip"
     }
   ],
   "delete_files": [
