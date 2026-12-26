@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "v1.2.0: ускоренная обработка русских стримов, автоматическое определение 99 языков с установкой дополнительных языков прямо в программе, новый тариф PRO MAX (нарезка во время стрима, ведение аккаунтов на автопилоте + автопостинг, встроенный ИИ, автовебка ИИ, свои залипалки и стили субтитров), универсальный режим нарезки и улучшения стабильности.",
+  "version": "1.2.1",
+  "notes": "v1.2.1: ускоренная обработка русских стримов, автоматическое определение 99 языков с установкой дополнительных языков прямо в программе, новый тариф PRO MAX (нарезка во время стрима, ведение аккаунтов на автопилоте + автопостинг, встроенный ИИ, автовебка ИИ, свои залипалки и стили субтитров), универсальный режим нарезки, улучшения стабильности + bugfix.",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.2.0",
+      "name": "Обновление кода AClipper v1.2.1",
       "clean_dirs": [
         "_internal/core"
       ],
@@ -17,12 +17,13 @@
         "core",
         "downloader.py",
         "_internal/_vlt",
-        "_internal/pyarmor_runtime_000000"
+        "_internal/pyarmor_runtime_000000",
+        "models/face_detect/facecam.onnx"
       ],
-      "filename": "AClipper_Update_v1.2.0.zip",
-      "sha256": "604c82b5359d728a7036bb3282fe5d311fcc0d2b9693345be9e5cc66c67d65cf",
-      "size_bytes": 192646584,
-      "url": "https://github.com/Acll0/AClipper/releases/download/1.2.0/AClipper_Update_v1.2.0.zip"
+      "filename": "AClipper_Update_v1.2.1.zip",
+      "sha256": "deccf50f10b4e77707e5aa1adb499585eca5d671ded4c2ff219ef01786d291b4",
+      "size_bytes": 46369295,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.1/AClipper_Update_v1.2.1.zip"
     },
     {
       "id": "ffmpeg_compat",
@@ -58,6 +59,39 @@
       "url": "https://github.com/Acll0/AClipper/releases/download/v1.0.9.1/AClipper_YtDlp_Runtime.zip"
     },
     {
+      "id": "models_core",
+      "name": "Базовые модели ИИ (определение языков и YuNet)",
+      "check_path": "models/lang_id/model.bin",
+      "min_size_bytes": 75538270,
+      "check_sha256": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1",
+      "filename": "AClipper_Models_Core_v1.zip",
+      "sha256": "bd367f5763b9c251221d1f756787609450a18156b57fbd2b32c0c5967b2c454a",
+      "size_bytes": 70127713,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.1/AClipper_Models_Core_v1.zip"
+    },
+    {
+      "id": "facecam_model",
+      "name": "Защищённая модель автовебки ИИ",
+      "check_path": "models/face_detect/facecam.enc",
+      "min_size_bytes": 37931322,
+      "check_sha256": "8d01768f13efd6fe059f2b528694793f94918466e0b36b1b836e5862ca813cf8",
+      "filename": "AClipper_Facecam_v1.zip",
+      "sha256": "445c1a9acff7a37f79c5f423ec17ceec906d8525ff862b2c6fa38dde406ece3f",
+      "size_bytes": 37943015,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.1/AClipper_Facecam_v1.zip"
+    },
+    {
+      "id": "opencv_runtime",
+      "name": "Видео-движок OpenCV (для автовебки и анализа кадров)",
+      "check_path": "_internal/cv2/cv2.pyd",
+      "min_size_bytes": 86293504,
+      "check_sha256": "f1e76ab01cf4d33af780adf8ada1a26c5eaeecc55d2cbe8a5e288195e8f9b0dd",
+      "filename": "AClipper_OpenCV_Runtime_v1.zip",
+      "sha256": "6dc58712c402e98ce28aa2452eaed32eb06404d3133cb194057b304f40aa3337",
+      "size_bytes": 43880461,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.1/AClipper_OpenCV_Runtime_v1.zip"
+    },
+    {
       "id": "gigaam_v4_ru",
       "name": "Русский язык (обязательный языковой пакет)",
       "check_path": "models/gigaam_v4/v4_rnnt_encoder.int8.onnx",
@@ -73,6 +107,7 @@
     "core",
     "downloader.py",
     "_internal/_vlt",
-    "_internal/pyarmor_runtime_000000"
+    "_internal/pyarmor_runtime_000000",
+    "models/face_detect/facecam.onnx"
   ]
 }
