@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "v1.2.1: ускоренная обработка русских стримов, автоматическое определение 99 языков с установкой дополнительных языков прямо в программе, новый тариф PRO MAX (нарезка во время стрима, ведение аккаунтов на автопилоте + автопостинг, встроенный ИИ, автовебка ИИ, свои залипалки и стили субтитров), универсальный режим нарезки, улучшения стабильности + bugfix.",
+  "version": "1.2.2",
+  "notes": "v1.2.2: авто-хук пофикшен (добавлена белая вспышка), автовебка доработана (автопереключение на говорящего и улучшенное качество), ведение аккаунтов пофикшено + доработано (пофикшен баг с записью, перевход и копирование ссылки, статистика последних 10 роликов).",
   "min_patch_version": "1.0.2",
   "release_page_url": "https://github.com/Acll0/AClipper/releases",
   "clean_dirs": [
@@ -9,7 +9,7 @@
   "packages": [
     {
       "id": "core",
-      "name": "Обновление кода AClipper v1.2.1",
+      "name": "Обновление кода AClipper v1.2.2",
       "clean_dirs": [
         "_internal/core"
       ],
@@ -20,10 +20,10 @@
         "_internal/pyarmor_runtime_000000",
         "models/face_detect/facecam.onnx"
       ],
-      "filename": "AClipper_Update_v1.2.1.zip",
-      "sha256": "deccf50f10b4e77707e5aa1adb499585eca5d671ded4c2ff219ef01786d291b4",
-      "size_bytes": 46369295,
-      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.1/AClipper_Update_v1.2.1.zip"
+      "filename": "AClipper_Update_v1.2.2.zip",
+      "sha256": "3ba9bf1978e8b8280b4b4421120bcec73299a11ede57d69859343d35d73769f2",
+      "size_bytes": 46580915,
+      "url": "https://github.com/Acll0/AClipper/releases/download/v1.2.2/AClipper_Update_v1.2.2.zip"
     },
     {
       "id": "ffmpeg_compat",
